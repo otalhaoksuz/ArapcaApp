@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "arabic": "كَتَبَ",
+    "turkish": "Yazdı",
+    "root": "ك-ت-ب",
+    "type": "Fiil",
+    "example_ar": "كَتَبَ الطَّالِبُ وَاجِبَهُ.",
+    "example_tr": "Öğrenci ödevini yazdı."
+  },
+  {
+    "id": 2,
+    "arabic": "قَرَأَ",
+    "turkish": "Okudu",
+    "root": "ق-ر-أ",
+    "type": "Fiil",
+    "example_ar": "قَرَأَ الرَّجُلُ الصَّحِيفَةَ.",
+    "example_tr": "Adam gazeteyi okudu."
+  },
+  {
+    "id": 3,
+    "arabic": "ذَهَبَ",
+    "turkish": "Gitti",
+    "root": "ذ-ه-ب",
+    "type": "Fiil",
+    "example_ar": "ذَهَبَ العَامِلُ إِلَى المَصْنَعِ.",
+    "example_tr": "İşçi fabrikaya gitti."
+  },
+  {
+    "id": 4,
+    "arabic": "جَاءَ",
+    "turkish": "Geldi",
+    "root": "ج-ي-أ",
+    "type": "Fiil",
+    "example_ar": "جَاءَ الضَّيْفُ فِي المَسَاءِ.",
+    "example_tr": "Misafir akşam geldi."
+  },
+  {
+    "id": 5,
+    "arabic": "أَكَلَ",
+    "turkish": "Yedi",
+    "root": "أ-ك-ل",
+    "type": "Fiil",
+    "example_ar": "أَكَلَ الطِّفْلُ طَعَامَهُ.",
+    "example_tr": "Çocuk yemeğini yedi."
+  },
+  {
+    "id": 6,
+    "arabic": "شَرِبَ",
+    "turkish": "İçti",
+    "root": "ش-ر-ب",
+    "type": "Fiil",
+    "example_ar": "شَرِبَ المَرِيضُ الدَّوَاءَ.",
+    "example_tr": "Hasta ilacı içti."
+  },
+  {
+    "id": 7,
+    "arabic": "نَامَ",
+    "turkish": "Uyudu",
+    "root": "ن-و-م",
+    "type": "Fiil",
+    "example_ar": "نَامَ الرَّضِيعُ مُبَكِّرًا.",
+    "example_tr": "Bebek erkenden uyudu."
+  },
+  {
+    "id": 8,
+    "arabic": "قَامَ",
+    "turkish": "Kalktı",
+    "root": "ق-و-م",
+    "type": "Fiil",
+    "example_ar": "قَامَ الرَّجُلُ مِنْ مَكَانِهِ.",
+    "example_tr": "Adam yerinden kalktı."
+  },
+  {
+    "id": 9,
+    "arabic": "جَلَسَ",
+    "turkish": "Oturdu",
+    "root": "ج-ل-س",
+    "type": "Fiil",
+    "example_ar": "جَلَسَ الجَدُّ عَلَى الكُرْسِيِّ.",
+    "example_tr": "Dede sandalyeye oturdu."
+  },
+  {
+    "id": 10,
+    "arabic": "عَمِلَ",
+    "turkish": "Çalıştı / Yaptı",
+    "root": "ع-م-ل",
+    "type": "Fiil",
+    "example_ar": "عَمِلَ المُهَنْدِسُ بِجِدٍّ.",
+    "example_tr": "Mühendis ciddiyetle çalıştı."
+  },
+  {
+    "id": 11,
+    "arabic": "فَعَلَ",
+    "turkish": "Yaptı",
+    "root": "ف-ع-ل",
+    "type": "Fiil",
+    "example_ar": "فَعَلَ الخَيْرَ لِلنَّاسِ.",
+    "example_tr": "İnsanlara iyilik yaptı."
+  },
+  {
+    "id": 12,
+    "arabic": "قَالَ",
+    "turkish": "Dedi / Söyledi",
+    "root": "ق-و-ل",
+    "type": "Fiil",
+    "example_ar": "قَالَ الشَّاهِدُ الحَقِيقَةَ.",
+    "example_tr": "Şahit gerçeği söyledi."
+  },
+  {
+    "id": 13,
+    "arabic": "سَمِعَ",
+    "turkish": "Duydu / İşitti",
+    "root": "س-م-ع",
+    "type": "Fiil",
+    "example_ar": "سَمِعَ المُسْلِمُ الأَذَانَ.",
+    "example_tr": "Müslüman ezanı işitti."
+  },
+  {
+    "id": 14,
+    "arabic": "رَأَى",
+    "turkish": "Gördü",
+    "root": "ر-أ-ي",
+    "type": "Fiil",
+    "example_ar": "رَأَى السَّائِحُ آثَارًا قَدِيمَةً.",
+    "example_tr": "Turist eski eserler gördü."
+  },
+  {
+    "id": 15,
+    "arabic": "نَظَرَ",
+    "turkish": "Baktı",
+    "root": "ن-ظ-ر",
+    "type": "Fiil",
+    "example_ar": "نَظَرَ الطَّالِبُ إِلَى السَّبُّورَةِ.",
+    "example_tr": "Öğrenci tahtaya baktı."
+  },
+  {
+    "id": 16,
+    "arabic": "دَخَلَ",
+    "turkish": "Girdi",
+    "root": "د-خ-ل",
+    "type": "Fiil",
+    "example_ar": "دَخَلَ المُعَلِّمُ إِلَى الصَّفِّ.",
+    "example_tr": "Öğretmen sınıfa girdi."
+  },
+  {
+    "id": 17,
+    "arabic": "خَرَجَ",
+    "turkish": "Çıktı",
+    "root": "خ-ر-ج",
+    "type": "Fiil",
+    "example_ar": "خَرَجَ المُوَظَّفُ مِنَ الشَّرِكَةِ.",
+    "example_tr": "Çalışan şirketten çıktı."
+  },
+  {
+    "id": 18,
+    "arabic": "رَجَعَ",
+    "turkish": "Döndü",
+    "root": "ر-ج-ع",
+    "type": "Fiil",
+    "example_ar": "رَجَعَ المُسَافِرُ إِلَى وَطَنِهِ.",
+    "example_tr": "Yolcu vatanına döndü."
+  },
+  {
+    "id": 19,
+    "arabic": "فَتَحَ",
+    "turkish": "Açtı",
+    "root": "ف-ت-ح",
+    "type": "Fiil",
+    "example_ar": "فَتَحَ التَّاجِرُ دُكَّانَهُ.",
+    "example_tr": "Tüccar dükkanını açtı."
+  },
+  {
+    "id": 20,
+    "arabic": "أَغْلَقَ",
+    "turkish": "Kapattı",
+    "root": "غ-ل-ق",
+    "type": "Fiil",
+    "example_ar": "أَغْلَقَ الحَارِسُ البَابَ.",
+    "example_tr": "Bekçi kapıyı kapattı."
+  },
+  {
+    "id": 21,
+    "arabic": "عَرَفَ",
+    "turkish": "Bildi / Tanıdı",
+    "root": "ع-ر-ف",
+    "type": "Fiil",
+    "example_ar": "عَرَفَ الصَّدِيقُ صَدِيقَهُ.",
+    "example_tr": "Arkadaş arkadaşını tanıdı."
+  },
+  {
+    "id": 22,
+    "arabic": "فَهِمَ",
+    "turkish": "Anladı",
+    "root": "ف-ه-م",
+    "type": "Fiil",
+    "example_ar": "فَهِمَ التِّلْمِيذُ المَسْأَلَةَ.",
+    "example_tr": "Öğrenci problemi anladı."
+  },
+  {
+    "id": 23,
+    "arabic": "سَأَلَ",
+    "turkish": "Sordu",
+    "root": "س-أ-ل",
+    "type": "Fiil",
+    "example_ar": "سَأَلَ الصَّحَفِيُّ سُؤَالًا.",
+    "example_tr": "Gazeteci bir soru sordu."
+  },
+  {
+    "id": 24,
+    "arabic": "أَجَابَ",
+    "turkish": "Cevap verdi",
+    "root": "ج-و-ب",
+    "type": "Fiil",
+    "example_ar": "أَجَابَ الطَّالِبُ عَنِ السُّؤَالِ.",
+    "example_tr": "Öğrenci soruya cevap verdi."
+  },
+  {
+    "id": 25,
+    "arabic": "بَدَأَ",
+    "turkish": "Başladı",
+    "root": "ب-د-أ",
+    "type": "Fiil",
+    "example_ar": "بَدَأَ الاِمْتِحَانُ صَبَاحًا.",
+    "example_tr": "Sınav sabah başladı."
+  },
+  {
+    "id": 26,
+    "arabic": "اِنْتَهَى",
+    "turkish": "Bitti",
+    "root": "ن-ه-ي",
+    "type": "Fiil",
+    "example_ar": "اِنْتَهَى الاِجْتِمَاعُ.",
+    "example_tr": "Toplantı bitti."
+  },
+  {
+    "id": 27,
+    "arabic": "وَجَدَ",
+    "turkish": "Buldu",
+    "root": "و-ج-د",
+    "type": "Fiil",
+    "example_ar": "وَجَدَ الشُّرْطِيُّ الدَّلِيلَ.",
+    "example_tr": "Polis delili buldu."
+  },
+  {
+    "id": 28,
+    "arabic": "بَحَثَ",
+    "turkish": "Aradı",
+    "root": "ب-ح-ث",
+    "type": "Fiil",
+    "example_ar": "بَحَثَ العَالِمُ عَنِ الحَقِيقَةِ.",
+    "example_tr": "Alim gerçeği aradı."
+  },
+  {
+    "id": 29,
+    "arabic": "أَخَذَ",
+    "turkish": "Aldı",
+    "root": "أ-خ-ذ",
+    "type": "Fiil",
+    "example_ar": "أَخَذَ المَرِيضُ الدَّوَاءَ.",
+    "example_tr": "Hasta ilacı aldı."
+  },
+  {
+    "id": 30,
+    "arabic": "أَعْطَى",
+    "turkish": "Verdi",
+    "root": "ع-ط-و",
+    "type": "Fiil",
+    "example_ar": "أَعْطَى الغَنِيُّ الفَقِيرَ مَالًا.",
+    "example_tr": "Zengin fakire para verdi."
+  },
+  {
+    "id": 31,
+    "arabic": "لَعِبَ",
+    "turkish": "Oynadı",
+    "root": "ل-ع-ب",
+    "type": "Fiil",
+    "example_ar": "لَعِبَ الأَطْفَالُ فِي الحَدِيقَةِ.",
+    "example_tr": "Çocuklar bahçede oynadı."
+  },
+  {
+    "id": 32,
+    "arabic": "دَرَسَ",
+    "turkish": "Ders çalıştı",
+    "root": "د-ر-س",
+    "type": "Fiil",
+    "example_ar": "دَرَسَ الشَّابُّ لِلاِمْتِحَانِ.",
+    "example_tr": "Genç sınav için çalıştı."
+  },
+  {
+    "id": 33,
+    "arabic": "عَلَّمَ",
+    "turkish": "Öğretti",
+    "root": "ع-ل-م",
+    "type": "Fiil",
+    "example_ar": "عَلَّمَ الأُسْتَاذُ الطُّلَّابَ.",
+    "example_tr": "Hoca öğrencilere öğretti."
+  },
+  {
+    "id": 34,
+    "arabic": "تَعَلَّمَ",
+    "turkish": "Öğrendi",
+    "root": "ع-ل-م",
+    "type": "Fiil",
+    "example_ar": "تَعَلَّمَ الأَجْنَبِيُّ اللُّغَةَ العَرَبِيَّةَ.",
+    "example_tr": "Yabancı Arap dilini öğrendi."
+  },
+  {
+    "id": 35,
+    "arabic": "فَكَّرَ",
+    "turkish": "Düşündü",
+    "root": "ف-ك-ر",
+    "type": "Fiil",
+    "example_ar": "فَكَّرَ العَالِمُ فِي المُشْكِلَةِ.",
+    "example_tr": "Alim problem hakkında düşündü."
+  },
+  {
+    "id": 36,
+    "arabic": "تَكَلَّمَ",
+    "turkish": "Konuştu",
+    "root": "ك-ل-م",
+    "type": "Fiil",
+    "example_ar": "تَكَلَّمَ الخَطِيبُ بِفَصَاحَةٍ.",
+    "example_tr": "Hatip akıcı bir şekilde konuştu."
+  },
+  {
+    "id": 37,
+    "arabic": "حَاوَلَ",
+    "turkish": "Denedi / Çabaladı",
+    "root": "ح-و-ل",
+    "type": "Fiil",
+    "example_ar": "حَاوَلَ اللَّاعِبُ تَسْجِيلَ هَدَفٍ.",
+    "example_tr": "Oyuncu gol atmayı denedi."
+  },
+  {
+    "id": 38,
+    "arabic": "اِسْتَطَاعَ",
+    "turkish": "Gücü yetti / Yapabildi",
+    "root": "ط-و-ع",
+    "type": "Fiil",
+    "example_ar": "اِسْتَطَاعَ الرَّجُلُ حَمْلَ الصُّنْدُوقِ.",
+    "example_tr": "Adam kutuyu taşıyabildi."
+  },
+  {
+    "id": 39,
+    "arabic": "سَافَرَ",
+    "turkish": "Yolculuk yaptı",
+    "root": "س-ف-ر",
+    "type": "Fiil",
+    "example_ar": "سَافَرَتِ الأُسْرَةُ إِلَى الخَارِجِ.",
+    "example_tr": "Aile yurtdışına yolculuk yaptı."
+  },
+  {
+    "id": 40,
+    "arabic": "وَصَلَ",
+    "turkish": "Ulaştı / Vardı",
+    "root": "و-ص-ل",
+    "type": "Fiil",
+    "example_ar": "وَصَلَ القِطَارُ فِي المَوْعِدِ.",
+    "example_tr": "Tren vaktinde ulaştı."
+  },
+  {
+    "id": 41,
+    "arabic": "مَشَى",
+    "turkish": "Yürüdü",
+    "root": "م-ش-ي",
+    "type": "Fiil",
+    "example_ar": "مَشَى الرَّجُلُ عَلَى الرَّصِيفِ.",
+    "example_tr": "Adam kaldırımda yürüdü."
+  },
+  {
+    "id": 42,
+    "arabic": "رَكَضَ",
+    "turkish": "Koştu",
+    "root": "ر-ك-ض",
+    "type": "Fiil",
+    "example_ar": "رَكَضَ الرِّيَاضِيُّ فِي السَّاحَةِ.",
+    "example_tr": "Sporcu sahada koştu."
+  },
+  {
+    "id": 43,
+    "arabic": "بَكَى",
+    "turkish": "Ağladı",
+    "root": "ب-ك-ي",
+    "type": "Fiil",
+    "example_ar": "بَكَى اليَتِيمُ بِصَوْتٍ خَافِتٍ.",
+    "example_tr": "Yetim kısık sesle ağladı."
+  },
+  {
+    "id": 44,
+    "arabic": "ضَحِكَ",
+    "turkish": "Güldü",
+    "root": "ض-ح-ك",
+    "type": "Fiil",
+    "example_ar": "ضَحِكَ الجُمْهُورُ كَثِيرًا.",
+    "example_tr": "Seyirci çok güldü."
+  },
+  {
+    "id": 45,
+    "arabic": "اِبْتَسَمَ",
+    "turkish": "Gülümsedi",
+    "root": "ب-س-م",
+    "type": "Fiil",
+    "example_ar": "اِبْتَسَمَتِ الأُمُّ لِطِفْلِهَا.",
+    "example_tr": "Anne çocuğuna gülümsedi."
+  },
+  {
+    "id": 46,
+    "arabic": "خَافَ",
+    "turkish": "Korktu",
+    "root": "خ-و-ف",
+    "type": "Fiil",
+    "example_ar": "خَافَ الطِّفْلُ مِنَ الظَّلَامِ.",
+    "example_tr": "Çocuk karanlıktan korktu."
+  },
+  {
+    "id": 47,
+    "arabic": "أَحَبَّ",
+    "turkish": "Sevdi",
+    "root": "ح-ب-ب",
+    "type": "Fiil",
+    "example_ar": "أَحَبَّ الإِنْسَانُ وَطَنَهُ.",
+    "example_tr": "İnsan vatanını sevdi."
+  },
+  {
+    "id": 48,
+    "arabic": "كَرِهَ",
+    "turkish": "Nefret etti / Sevmedi",
+    "root": "ك-ر-ه",
+    "type": "Fiil",
+    "example_ar": "كَرِهَ النَّاسُ الكَذِبَ.",
+    "example_tr": "İnsanlar yalandan nefret etti."
+  },
+  {
+    "id": 49,
+    "arabic": "اِشْتَرَى",
+    "turkish": "Satın aldı",
+    "root": "ش-ر-ي",
+    "type": "Fiil",
+    "example_ar": "اِشْتَرَى الزَّبُونُ سَيَّارَةً جَدِيدَةً.",
+    "example_tr": "Müşteri yeni bir araba satın aldı."
+  },
+  {
+    "id": 50,
+    "arabic": "بَاعَ",
+    "turkish": "Sattı",
+    "root": "ب-ي-ع",
+    "type": "Fiil",
+    "example_ar": "بَاعَ التَّاجِرُ بَضَائِعَهُ.",
+    "example_tr": "Tüccar mallarını sattı."
+  },
+  {
+    "id": 51,
+    "arabic": "بَحَثَ عَنْ",
+    "turkish": "Aradı",
+    "root": "ب-ح-ث",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "بَحَثَ الطَّالِبُ عَنِ الحَلِّ.",
+    "example_tr": "Öğrenci çözümü aradı."
+  },
+  {
+    "id": 52,
+    "arabic": "رَغِبَ فِي",
+    "turkish": "İstedi",
+    "root": "ر-غ-ب",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "رَغِبَ الرَّجُلُ فِي السَّفَرِ.",
+    "example_tr": "Adam yolculuk yapmak istedi."
+  },
+  {
+    "id": 53,
+    "arabic": "رَغِبَ عَنْ",
+    "turkish": "İstemedi / Yüz çevirdi",
+    "root": "ر-غ-ب",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "رَغِبَ المُؤْمِنُ عَنِ الشَّرِّ.",
+    "example_tr": "Mümin kötülükten yüz çevirdi."
+  },
+  {
+    "id": 54,
+    "arabic": "حَصَلَ عَلَى",
+    "turkish": "Elde etti",
+    "root": "ح-ص-ل",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "حَصَلَ الطَّالِبُ عَلَى الجَائِزَةِ.",
+    "example_tr": "Öğrenci ödülü elde etti."
+  },
+  {
+    "id": 55,
+    "arabic": "شَعَرَ بِـ",
+    "turkish": "Hissetti",
+    "root": "ش-ع-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "شَعَرَ المَرِيضُ بِأَلَمٍ شَدِيدٍ.",
+    "example_tr": "Hasta şiddetli bir ağrı hissetti."
+  },
+  {
+    "id": 56,
+    "arabic": "دَافَعَ عَنْ",
+    "turkish": "Savundu",
+    "root": "د-ف-ع",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "دَافَعَ الجُنْدِيُّ عَنِ الوَطَنِ.",
+    "example_tr": "Asker vatanı savundu."
+  },
+  {
+    "id": 57,
+    "arabic": "اِعْتَمَدَ عَلَى",
+    "turkish": "Dayandı / Güvendi",
+    "root": "ع-م-د",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِعْتَمَدَ النَّاجِحُ عَلَى نَفْسِهِ.",
+    "example_tr": "Başarılı kişi kendisine güvendi."
+  },
+  {
+    "id": 58,
+    "arabic": "أَدَّى إِلَى",
+    "turkish": "Yol açtı / Sebep oldu",
+    "root": "أ-د-ي",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "أَدَّى التَّعَبُ إِلَى المَرَضِ.",
+    "example_tr": "Yorgunluk hastalığa yol açtı."
+  },
+  {
+    "id": 59,
+    "arabic": "تَعَرَّفَ عَلَى",
+    "turkish": "Tanıştı",
+    "root": "ع-ر-ف",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "تَعَرَّفْتُ عَلَى صَدِيقٍ جَدِيدٍ.",
+    "example_tr": "Yeni bir arkadaşla tanıştım."
+  },
+  {
+    "id": 60,
+    "arabic": "سَأَلَ عَنْ",
+    "turkish": "Hakkında sordu / Araştırdı",
+    "root": "س-أ-ل",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "سَأَلَ المُدِيرُ عَنِ المُوَظَّفِ.",
+    "example_tr": "Müdür çalışanı sordu."
+  },
+  {
+    "id": 61,
+    "arabic": "رَضِيَ عَنْ",
+    "turkish": "Razı oldu",
+    "root": "ر-ض-و",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "رَضِيَ اللَّهُ عَنِ المُؤْمِنِينَ.",
+    "example_tr": "Allah müminlerden razı oldu."
+  },
+  {
+    "id": 62,
+    "arabic": "اِشْتَرَكَ فِي",
+    "turkish": "Katıldı",
+    "root": "ش-ر-ك",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِشْتَرَكَ اللَّاعِبُ فِي المُبَارَاةِ.",
+    "example_tr": "Oyuncu maça katıldı."
+  },
+  {
+    "id": 63,
+    "arabic": "تَكَوَّنَ مِنْ",
+    "turkish": "Oluştu / Meydana geldi",
+    "root": "ك-و-ن",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "تَكَوَّنَ الفَرِيقُ مِنْ عَشَرَةِ لَاعِبِينَ.",
+    "example_tr": "Takım on oyuncudan oluştu."
+  },
+  {
+    "id": 64,
+    "arabic": "عَجَزَ عَنْ",
+    "turkish": "Aciz kaldı / Yapamadı",
+    "root": "ع-ج-ز",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "عَجَزَ العَجُوزُ عَنِ المَشْيِ.",
+    "example_tr": "Yaşlı adam yürümekten aciz kaldı."
+  },
+  {
+    "id": 65,
+    "arabic": "أَجَابَ عَنْ",
+    "turkish": "Cevap verdi",
+    "root": "ج-و-ب",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "أَجَابَ التِّلْمِيذُ عَنِ السُّؤَالِ.",
+    "example_tr": "Öğrenci soruya cevap verdi."
+  },
+  {
+    "id": 66,
+    "arabic": "وَافَقَ عَلَى",
+    "turkish": "Onayladı / Kabul etti",
+    "root": "و-ف-ق",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "وَافَقَ المُدِيرُ عَلَى الاِقْتِرَاحِ.",
+    "example_tr": "Müdür öneriyi onayladı."
+  },
+  {
+    "id": 67,
+    "arabic": "بَدَأَ بِـ",
+    "turkish": "Başladı",
+    "root": "ب-د-أ",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "بَدَأَ الخَطِيبُ بِالحَمْدِ.",
+    "example_tr": "Hatip hamd ile başladı."
+  },
+  {
+    "id": 68,
+    "arabic": "قَامَ بِـ",
+    "turkish": "Yaptı / Gerçekleştirdi",
+    "root": "ق-و-م",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "قَامَ المُهَنْدِسُ بِمَشْرُوعٍ كَبِيرٍ.",
+    "example_tr": "Mühendis büyük bir proje gerçekleştirdi."
+  },
+  {
+    "id": 69,
+    "arabic": "تَمَتَّعَ بِـ",
+    "turkish": "Tadını çıkardı / Faydalandı",
+    "root": "م-ت-ع",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "تَمَتَّعَ السَّائِحُ بِالمَنْظَرِ.",
+    "example_tr": "Turist manzaranın tadını çıkardı."
+  },
+  {
+    "id": 70,
+    "arabic": "اِعْتَذَرَ عَنْ",
+    "turkish": "Özür diledi",
+    "root": "ع-ذ-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِعْتَذَرَ الطَّالِبُ عَنِ التَّأَخُّرِ.",
+    "example_tr": "Öğrenci gecikmeden dolayı özür diledi."
+  },
+  {
+    "id": 71,
+    "arabic": "أَثَّرَ فِي",
+    "turkish": "Etkiledi",
+    "root": "أ-ث-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "أَثَّرَ الكِتَابُ فِي حَيَاتِي.",
+    "example_tr": "Kitap hayatımı etkiledi."
+  },
+  {
+    "id": 72,
+    "arabic": "تَعَلَّقَ بِـ",
+    "turkish": "Bağlı oldu / İlgili oldu",
+    "root": "ع-ل-ق",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "تَعَلَّقَ الطِّفْلُ بِأُمِّهِ.",
+    "example_tr": "Çocuk annesine bağlandı."
+  },
+  {
+    "id": 73,
+    "arabic": "سَمِحَ لِـ",
+    "turkish": "İzin verdi",
+    "root": "س-م-ح",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "سَمِحَ الأَبُ لِوَلَدِهِ بِالخُرُوجِ.",
+    "example_tr": "Baba oğluna çıkması için izin verdi."
+  },
+  {
+    "id": 74,
+    "arabic": "رَدَّ عَلَى",
+    "turkish": "Karşılık verdi / Cevap verdi",
+    "root": "ر-د-د",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "رَدَّ الرَّجُلُ عَلَى الرِّسَالَةِ.",
+    "example_tr": "Adam mesaja cevap verdi."
+  },
+  {
+    "id": 75,
+    "arabic": "خَافَ مِنْ",
+    "turkish": "Korktu",
+    "root": "خ-و-ف",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "خَافَ الطِّفْلُ مِنَ الكَلْبِ.",
+    "example_tr": "Çocuk köpekten korktu."
+  },
+  {
+    "id": 76,
+    "arabic": "اِقْتَرَبَ مِنْ",
+    "turkish": "Yaklaştı",
+    "root": "ق-ر-ب",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِقْتَرَبَ القِطَارُ مِنَ المَحَطَّةِ.",
+    "example_tr": "Tren istasyona yaklaştı."
+  },
+  {
+    "id": 77,
+    "arabic": "اِبْتَعَدَ عَنْ",
+    "turkish": "Uzaklaştı",
+    "root": "ب-ع-د",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِبْتَعَدَ السَّائِحُ عَنِ المَدِينَةِ.",
+    "example_tr": "Turist şehirden uzaklaştı."
+  },
+  {
+    "id": 78,
+    "arabic": "غَضِبَ عَلَى",
+    "turkish": "Kızdı",
+    "root": "غ-ض-ب",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "غَضِبَ المُعَلِّمُ عَلَى التِّلْمِيذِ.",
+    "example_tr": "Öğretmen öğrenciye kızdı."
+  },
+  {
+    "id": 79,
+    "arabic": "فَكَّرَ فِي",
+    "turkish": "Düşündü",
+    "root": "ف-ك-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "فَكَّرَ الرَّجُلُ فِي المُسْتَقْبَلِ.",
+    "example_tr": "Adam geleceği düşündü."
+  },
+  {
+    "id": 80,
+    "arabic": "تَخَلَّصَ مِنْ",
+    "turkish": "Kurtuldu",
+    "root": "خ-ل-ص",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "تَخَلَّصَ المَرِيضُ مِنَ الأَلَمِ.",
+    "example_tr": "Hasta ağrıdan kurtuldu."
+  },
+  {
+    "id": 81,
+    "arabic": "حَافَظَ عَلَى",
+    "turkish": "Korudu / Muhafaza etti",
+    "root": "ح-ف-ظ",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "حَافَظَ المُسْلِمُ عَلَى الصَّلَاةِ.",
+    "example_tr": "Müslüman namazı muhafaza etti."
+  },
+  {
+    "id": 82,
+    "arabic": "سَلَّمَ عَلَى",
+    "turkish": "Selam verdi",
+    "root": "س-ل-م",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "سَلَّمَ الرَّجُلُ عَلَى ضَيْفِهِ.",
+    "example_tr": "Adam misafirine selam verdi."
+  },
+  {
+    "id": 83,
+    "arabic": "نَجَحَ فِي",
+    "turkish": "Başardı / Geçti",
+    "root": "ن-ج-ح",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "نَجَحَ الطَّالِبُ فِي الاِمْتِحَانِ.",
+    "example_tr": "Öğrenci sınavda başarılı oldu."
+  },
+  {
+    "id": 84,
+    "arabic": "فَشِلَ فِي",
+    "turkish": "Başarısız oldu",
+    "root": "ف-ش-ل",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "فَشِلَ التَّاجِرُ فِي مَشْرُوعِهِ.",
+    "example_tr": "Tüccar projesinde başarısız oldu."
+  },
+  {
+    "id": 85,
+    "arabic": "حَكَمَ عَلَى",
+    "turkish": "Hükmetti / Cezalandırdı",
+    "root": "ح-ك-م",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "حَكَمَ القَاضِي عَلَى اللِّصِّ.",
+    "example_tr": "Hakim hırsızı cezalandırdı."
+  },
+  {
+    "id": 86,
+    "arabic": "اِنْتَهَى مِنْ",
+    "turkish": "Bitirdi",
+    "root": "ن-ه-ي",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِنْتَهَى العَامِلُ مِنَ العَمَلِ.",
+    "example_tr": "İşçi işi bitirdi."
+  },
+  {
+    "id": 87,
+    "arabic": "تَرَاجَعَ عَنْ",
+    "turkish": "Vazgeçti / Geri adım attı",
+    "root": "ر-ج-ع",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "تَرَاجَعَ المُدِيرُ عَنْ قَرَارِهِ.",
+    "example_tr": "Müdür kararından vazgeçti."
+  },
+  {
+    "id": 88,
+    "arabic": "اِنْضَمَّ إِلَى",
+    "turkish": "Katıldı",
+    "root": "ض-م-م",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِنْضَمَّ اللَّاعِبُ إِلَى الفَرِيقِ.",
+    "example_tr": "Oyuncu takıma katıldı."
+  },
+  {
+    "id": 89,
+    "arabic": "عَبَّرَ عَنْ",
+    "turkish": "İfade etti",
+    "root": "ع-ب-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "عَبَّرَ الكَاتِبُ عَنْ رَأْيِهِ.",
+    "example_tr": "Yazar görüşünü ifade etti."
+  },
+  {
+    "id": 90,
+    "arabic": "اِعْتَنَى بِـ",
+    "turkish": "İlgilendi / Bakım yaptı",
+    "root": "ع-ن-ي",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِعْتَنَتِ الأُمُّ بِطِفْلِهَا.",
+    "example_tr": "Anne çocuğuyla ilgilendi."
+  },
+  {
+    "id": 91,
+    "arabic": "أَشَارَ إِلَى",
+    "turkish": "İşaret etti",
+    "root": "ش-و-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "أَشَارَ الدَّلِيلُ إِلَى الطَّرِيقِ.",
+    "example_tr": "Rehber yolu işaret etti."
+  },
+  {
+    "id": 92,
+    "arabic": "قَضَى عَلَى",
+    "turkish": "Yok etti",
+    "root": "ق-ض-ي",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "قَضَى الجَيْشُ عَلَى العَدُوِّ.",
+    "example_tr": "Ordu düşmanı yok etti."
+  },
+  {
+    "id": 93,
+    "arabic": "مَرَّ بِـ",
+    "turkish": "Uğradı",
+    "root": "م-ر-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "مَرَّ الرَّجُلُ بِالسُّوقِ.",
+    "example_tr": "Adam pazara uğradı."
+  },
+  {
+    "id": 94,
+    "arabic": "بَكَى عَلَى",
+    "turkish": "Ağladı",
+    "root": "ب-ك-ي",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "بَكَى الطِّفْلُ عَلَى لُعْبَتِهِ.",
+    "example_tr": "Çocuk oyuncağına ağladı."
+  },
+  {
+    "id": 95,
+    "arabic": "اِشْتَهَرَ بِـ",
+    "turkish": "Meşhur oldu",
+    "root": "ش-ه-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "اِشْتَهَرَ العَالِمُ بِذَكَائِهِ.",
+    "example_tr": "Alim zekasıyla meşhur oldu."
+  },
+  {
+    "id": 96,
+    "arabic": "بَحَثَ فِي",
+    "turkish": "Araştırdı / İnceledi",
+    "root": "ب-ح-ث",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "بَحَثَ العَالِمُ فِي المَوْضُوعِ.",
+    "example_tr": "Alim konuyu araştırdı."
+  },
+  {
+    "id": 97,
+    "arabic": "نَتَجَ عَنْ",
+    "turkish": "Kaynaklandı / Ortaya çıktı",
+    "root": "ن-ت-ج",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "نَتَجَ الحَادِثُ عَنِ السُّرْعَةِ.",
+    "example_tr": "Kaza hızdan kaynaklandı."
+  },
+  {
+    "id": 98,
+    "arabic": "رَكَّزَ عَلَى",
+    "turkish": "Odaklandı",
+    "root": "ر-ك-ز",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "رَكَّزَ الطَّالِبُ عَلَى الدَّرْسِ.",
+    "example_tr": "Öğrenci derse odaklandı."
+  },
+  {
+    "id": 99,
+    "arabic": "تَعَوَّدَ عَلَى",
+    "turkish": "Alıştı",
+    "root": "ع-و-د",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "تَعَوَّدَ الشَّابُّ عَلَى العَمَلِ.",
+    "example_tr": "Genç çalışmaya alıştı."
+  },
+  {
+    "id": 100,
+    "arabic": "سَخِرَ مِنْ",
+    "turkish": "Alay etti",
+    "root": "س-خ-ر",
+    "type": "Fiil - Harf-i Cerli",
+    "example_ar": "سَخِرَ الجَاهِلُ مِنَ العَالِمِ.",
+    "example_tr": "Cahil alimle alay etti."
+  },
+  {
+    "id": 101,
+    "arabic": "كُتُب",
+    "turkish": "Kitaplar",
+    "root": "ك-ت-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "قَرَأْتُ كُتُبًا كَثِيرَةً فِي المَكْتَبَةِ.",
+    "example_tr": "Kütüphanede çok kitaplar okudum."
+  },
+  {
+    "id": 102,
+    "arabic": "رِجَال",
+    "turkish": "Adamlar",
+    "root": "ر-ج-ل",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "يَعْمَلُ هَؤُلَاءِ الرِّجَالُ فِي المَصْنَعِ.",
+    "example_tr": "Bu adamlar fabrikada çalışıyor."
+  },
+  {
+    "id": 103,
+    "arabic": "عُلَمَاء",
+    "turkish": "Alimler / Bilim İnsanları",
+    "root": "ع-ل-م",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "يَحْتَرِمُ النَّاسُ العُلَمَاءَ الكِبَارَ.",
+    "example_tr": "İnsanlar büyük alimlere saygı duyar."
+  },
+  {
+    "id": 104,
+    "arabic": "طُلَّاب",
+    "turkish": "Öğrenciler",
+    "root": "ط-ل-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "نَجَحَ الطُّلَّابُ فِي الاِمْتِحَانِ.",
+    "example_tr": "Öğrenciler sınavda başarılı oldu."
+  },
+  {
+    "id": 105,
+    "arabic": "أَوْلَاد",
+    "turkish": "Çocuklar",
+    "root": "و-ل-د",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "يَلْعَبُ الأَوْلَادُ فِي الحَدِيقَةِ.",
+    "example_tr": "Çocuklar bahçede oynuyor."
+  },
+  {
+    "id": 106,
+    "arabic": "أَقْلَام",
+    "turkish": "Kalemler",
+    "root": "ق-ل-م",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "اِشْتَرَيْتُ أَقْلَامًا جَدِيدَةً.",
+    "example_tr": "Yeni kalemler satın aldım."
+  },
+  {
+    "id": 107,
+    "arabic": "أَبْوَاب",
+    "turkish": "Kapılar",
+    "root": "ب-و-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "أَبْوَابُ المَدْرَسَةِ مَفْتُوحَةٌ.",
+    "example_tr": "Okulun kapıları açıktır."
+  },
+  {
+    "id": 108,
+    "arabic": "مَدَارِس",
+    "turkish": "Okullar",
+    "root": "د-ر-س",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "تُوجَدُ مَدَارِسُ كَثِيرَةٌ فِي المَدِينَةِ.",
+    "example_tr": "Şehirde çok okul vardır."
+  },
+  {
+    "id": 109,
+    "arabic": "مَسَاجِد",
+    "turkish": "Camiler / Mescitler",
+    "root": "س-ج-د",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "صَلَّيْنَا فِي مَسَاجِدِ إِسْطَنْبُولَ.",
+    "example_tr": "İstanbul'un camilerinde namaz kıldık."
+  },
+  {
+    "id": 110,
+    "arabic": "أَيَّام",
+    "turkish": "Günler",
+    "root": "ي-و-م",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "قَضَيْتُ أَيَّامًا جَمِيلَةً فِي العُطْلَةِ.",
+    "example_tr": "Tatilde güzel günler geçirdim."
+  },
+  {
+    "id": 111,
+    "arabic": "بُيُوت",
+    "turkish": "Evler",
+    "root": "ب-ي-ت",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "بَنَى المُهَنْدِسُونَ بُيُوتًا عَالِيَةً.",
+    "example_tr": "Mühendisler yüksek evler inşa etti."
+  },
+  {
+    "id": 112,
+    "arabic": "أَصْدِقَاء",
+    "turkish": "Arkadaşlar",
+    "root": "ص-د-ق",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "زَارَنِي أَصْدِقَاءٌ فِي المَرَضِ.",
+    "example_tr": "Hastalığımda arkadaşlar beni ziyaret etti."
+  },
+  {
+    "id": 113,
+    "arabic": "جِبَال",
+    "turkish": "Dağlar",
+    "root": "ج-ب-ل",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "الجِبَالُ مُرْتَفِعَةٌ جِدًّا.",
+    "example_tr": "Dağlar çok yüksektir."
+  },
+  {
+    "id": 114,
+    "arabic": "أَنْهَار",
+    "turkish": "Nehirler",
+    "root": "ن-ه-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "تَجْرِي الأَنْهَارُ فِي الرَّبِيعِ.",
+    "example_tr": "İlkbaharda nehirler akar."
+  },
+  {
+    "id": 115,
+    "arabic": "أَشْجَار",
+    "turkish": "Ağaçlar",
+    "root": "ش-ج-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "أَوْرَاقُ الأَشْجَارِ خَضْرَاءُ.",
+    "example_tr": "Ağaçların yaprakları yeşildir."
+  },
+  {
+    "id": 116,
+    "arabic": "كِلَاب",
+    "turkish": "Köpekler",
+    "root": "ك-ل-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "تَحْرُسُ الكِلَابُ المَزْرَعَةَ.",
+    "example_tr": "Köpekler çiftliği koruyor."
+  },
+  {
+    "id": 117,
+    "arabic": "حَقَائِب",
+    "turkish": "Çantalar",
+    "root": "ح-ق-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "حَمَلَ المُسَافِرُونَ حَقَائِبَهُمْ.",
+    "example_tr": "Yolcular çantalarını taşıdı."
+  },
+  {
+    "id": 118,
+    "arabic": "نَوَافِذ",
+    "turkish": "Pencereler",
+    "root": "ن-ف-ذ",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "فَتَحْتُ النَّوَافِذَ لِتَدْخُلَ الشَّمْسُ.",
+    "example_tr": "Güneş girmesi için pencereleri açtım."
+  },
+  {
+    "id": 119,
+    "arabic": "مَفَاتِيح",
+    "turkish": "Anahtarlar",
+    "root": "ف-ت-ح",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "ضَاعَتْ مَفَاتِيحُ السَّيَّارَةِ.",
+    "example_tr": "Arabanın anahtarları kayboldu."
+  },
+  {
+    "id": 120,
+    "arabic": "مَصَابِيح",
+    "turkish": "Lambalar",
+    "root": "ص-ب-ح",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "أَضَأْنَا مَصَابِيحَ الغُرْفَةِ.",
+    "example_tr": "Odanın lambalarını yaktık."
+  },
+  {
+    "id": 121,
+    "arabic": "شَوَارِع",
+    "turkish": "Sokaklar",
+    "root": "ش-ر-ع",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "شَوَارِعُ المَدِينَةِ مُزْدَحِمَةٌ.",
+    "example_tr": "Şehrin sokakları kalabalıktır."
+  },
+  {
+    "id": 122,
+    "arabic": "أَطِبَّاء",
+    "turkish": "Doktorlar",
+    "root": "ط-ب-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "عَالَجَ الأَطِبَّاءُ المَرْضَى.",
+    "example_tr": "Doktorlar hastaları tedavi etti."
+  },
+  {
+    "id": 123,
+    "arabic": "كَرَاسِي",
+    "turkish": "Sandalyeler",
+    "root": "ك-ر-س",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "جَلَسَ الضُّيُوفُ عَلَى الكَرَاسِي.",
+    "example_tr": "Misafirler sandalyelere oturdu."
+  },
+  {
+    "id": 124,
+    "arabic": "نِسَاء",
+    "turkish": "Kadınlar",
+    "root": "ن-س-و",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "تَعْمَلُ النِّسَاءُ فِي المُسْتَشْفَى.",
+    "example_tr": "Kadınlar hastanede çalışıyor."
+  },
+  {
+    "id": 125,
+    "arabic": "مُدُن",
+    "turkish": "Şehirler",
+    "root": "م-د-ن",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "زُرْتُ مُدُنًا تَارِيخِيَّةً.",
+    "example_tr": "Tarihi şehirleri ziyaret ettim."
+  },
+  {
+    "id": 126,
+    "arabic": "عُيُون",
+    "turkish": "Gözler / Pınarlar",
+    "root": "ع-ي-ن",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "عُيُونُ الطِّفْلَةِ زَرْقَاءُ.",
+    "example_tr": "Kız çocuğunun gözleri mavidir."
+  },
+  {
+    "id": 127,
+    "arabic": "قُلُوب",
+    "turkish": "Kalpler",
+    "root": "ق-ل-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "تَطْمَئِنُّ القُلُوبُ بِذِكْرِ اللَّهِ.",
+    "example_tr": "Kalpler Allah'ı anmakla huzur bulur."
+  },
+  {
+    "id": 128,
+    "arabic": "دُرُوس",
+    "turkish": "Dersler",
+    "root": "د-ر-س",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "رَاجَعَ الطَّالِبُ دُرُوسَهُ.",
+    "example_tr": "Öğrenci derslerini tekrar etti."
+  },
+  {
+    "id": 129,
+    "arabic": "أَمْوَال",
+    "turkish": "Mallar / Paralar",
+    "root": "م-و-ل",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "أَنْفَقَ التَّاجِرُ أَمْوَالًا كَثِيرَةً.",
+    "example_tr": "Tüccar çok paralar harcadı."
+  },
+  {
+    "id": 130,
+    "arabic": "أَعْمَال",
+    "turkish": "İşler",
+    "root": "ع-م-ل",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "هَذِهِ أَعْمَالٌ صَالِحَةٌ.",
+    "example_tr": "Bunlar salih amellerdir (iyi işlerdir)."
+  },
+  {
+    "id": 131,
+    "arabic": "أَخْبَار",
+    "turkish": "Haberler",
+    "root": "خ-ب-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "سَمِعْنَا أَخْبَارًا سَارَّةً اليَوْمَ.",
+    "example_tr": "Bugün sevindirici haberler duyduk."
+  },
+  {
+    "id": 132,
+    "arabic": "أَفْكَار",
+    "turkish": "Fikirler",
+    "root": "ف-ك-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "لَدَيْهِ أَفْكَارٌ مُفِيدَةٌ لِلْمَشْرُوعِ.",
+    "example_tr": "Proje için faydalı fikirleri var."
+  },
+  {
+    "id": 133,
+    "arabic": "أَمَاكِن",
+    "turkish": "Yerler / Mekanlar",
+    "root": "م-ك-ن",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "زُرْنَا أَمَاكِنَ سِيَاحِيَّةً فِي تُرْكِيَا.",
+    "example_tr": "Türkiye'de turistik yerler ziyaret ettik."
+  },
+  {
+    "id": 134,
+    "arabic": "رَسَائِل",
+    "turkish": "Mektuplar / Mesajlar",
+    "root": "ر-س-ل",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "وَصَلَتْنِي رَسَائِلُ عَبْرَ الهَاتِفِ.",
+    "example_tr": "Bana telefon aracılığıyla mesajlar ulaştı."
+  },
+  {
+    "id": 135,
+    "arabic": "صُوَر",
+    "turkish": "Resimler / Fotoğraflar",
+    "root": "ص-و-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "الْتَقَطْنَا صُوَرًا فِي الغَابَةِ.",
+    "example_tr": "Ormanda fotoğraflar çektik."
+  },
+  {
+    "id": 136,
+    "arabic": "مَكَاتِب",
+    "turkish": "Ofisler / Masalar",
+    "root": "ك-ت-ب",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "نَظَّفَ العُمَّالُ المَكَاتِبَ.",
+    "example_tr": "İşçiler ofisleri temizledi."
+  },
+  {
+    "id": 137,
+    "arabic": "غُرَف",
+    "turkish": "Odalar",
+    "root": "غ-ر-ف",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "فِي الفُنْدُقِ غُرَفٌ وَاسِعَةٌ.",
+    "example_tr": "Otelde geniş odalar var."
+  },
+  {
+    "id": 138,
+    "arabic": "قِصَص",
+    "turkish": "Hikayeler",
+    "root": "ق-ص-ص",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "قَرَأَتِ الأُمُّ قِصَصًا لِلْأَطْفَالِ.",
+    "example_tr": "Anne çocuklara hikayeler okudu."
+  },
+  {
+    "id": 139,
+    "arabic": "كِبَار",
+    "turkish": "Büyükler / Yaşlılar",
+    "root": "ك-ب-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "نَحْنُ نَحْتَرِمُ كِبَارَ السِّنِّ.",
+    "example_tr": "Biz yaşlılara (yaşı büyük olanlara) saygı duyarız."
+  },
+  {
+    "id": 140,
+    "arabic": "صِغَار",
+    "turkish": "Küçükler",
+    "root": "ص-غ-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "يَبْكِي الصِّغَارُ عِنْدَمَا يَجُوعُونَ.",
+    "example_tr": "Küçükler acıktıklarında ağlarlar."
+  },
+  {
+    "id": 141,
+    "arabic": "طُرُق",
+    "turkish": "Yollar",
+    "root": "ط-ر-ق",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "طُرُقُ القَرْيَةِ ضَيِّقَةٌ.",
+    "example_tr": "Köyün yolları dardır."
+  },
+  {
+    "id": 142,
+    "arabic": "حُقُوق",
+    "turkish": "Haklar",
+    "root": "ح-ق-ق",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "يَجِبُ أَنْ نَحْتَرِمَ حُقُوقَ الإِنْسَانِ.",
+    "example_tr": "İnsan haklarına saygı duymalıyız."
+  },
+  {
+    "id": 143,
+    "arabic": "وُجُوه",
+    "turkish": "Yüzler",
+    "root": "و-ج-ه",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "غَسَلَ الأَوْلَادُ وُجُوهَهُمْ.",
+    "example_tr": "Çocuklar yüzlerini yıkadı."
+  },
+  {
+    "id": 144,
+    "arabic": "سُيُوف",
+    "turkish": "Kılıçlar",
+    "root": "س-ي-ف",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "اِسْتَخْدَمَ المُحَارِبُونَ سُيُوفًا حَادَّةً.",
+    "example_tr": "Savaşçılar keskin kılıçlar kullandılar."
+  },
+  {
+    "id": 145,
+    "arabic": "مَلَابِس",
+    "turkish": "Elbiseler / Kıyafetler",
+    "root": "ل-ب-س",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "اِشْتَرَيْتُ مَلَابِسَ شَتْوِيَّةً.",
+    "example_tr": "Kışlık kıyafetler satın aldım."
+  },
+  {
+    "id": 146,
+    "arabic": "جُنُود",
+    "turkish": "Askerler",
+    "root": "ج-ن-د",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "يَحْمِي الجُنُودُ حُدُودَ الوَطَنِ.",
+    "example_tr": "Askerler vatanın sınırlarını koruyor."
+  },
+  {
+    "id": 147,
+    "arabic": "حُرُوف",
+    "turkish": "Harfler",
+    "root": "ح-ر-ف",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "تَعَلَّمَ الطِّفْلُ حُرُوفَ العَرَبِيَّةِ.",
+    "example_tr": "Çocuk Arapça harflerini öğrendi."
+  },
+  {
+    "id": 148,
+    "arabic": "أَسْمَاء",
+    "turkish": "İsimler",
+    "root": "س-م-و",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "حَفِظْتُ أَسْمَاءَ اللَّهِ الحُسْنَى.",
+    "example_tr": "Allah'ın güzel isimlerini ezberledim."
+  },
+  {
+    "id": 149,
+    "arabic": "هَدَايَا",
+    "turkish": "Hediyeler",
+    "root": "ه-د-ي",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "أَعْطَى الأَبُ هَدَايَا لِأَبْنَائِهِ.",
+    "example_tr": "Baba çocuklarına hediyeler verdi."
+  },
+  {
+    "id": 150,
+    "arabic": "أَشْهُر",
+    "turkish": "Aylar",
+    "root": "ش-ه-ر",
+    "type": "İsim - Kırık Çoğul",
+    "example_ar": "بَقِيتُ فِي العَاصِمَةِ ثَلَاثَةَ أَشْهُرٍ.",
+    "example_tr": "Başkentte üç ay kaldım."
+  },
+  {
+    "id": 151,
+    "arabic": "يَذْهَبُ",
+    "turkish": "Gidiyor / Gider",
+    "root": "ذ-ه-ب",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَذْهَبُ الطَّالِبُ إِلَى المَدْرَسَةِ.",
+    "example_tr": "Öğrenci okula gidiyor."
+  },
+  {
+    "id": 152,
+    "arabic": "يَكْتُبُ",
+    "turkish": "Yazıyor / Yazar",
+    "root": "ك-ت-ب",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَكْتُبُ الكَاتِبُ مَقَالًا مُهِمًّا.",
+    "example_tr": "Yazar önemli bir makale yazıyor."
+  },
+  {
+    "id": 153,
+    "arabic": "يَقْرَأُ",
+    "turkish": "Okuyor / Okur",
+    "root": "ق-ر-أ",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَقْرَأُ الرَّجُلُ القُرْآنَ كُلَّ يَوْمٍ.",
+    "example_tr": "Adam her gün Kuran okur."
+  },
+  {
+    "id": 154,
+    "arabic": "يَجْلِسُ",
+    "turkish": "Oturuyor / Oturur",
+    "root": "ج-ل-س",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَجْلِسُ الجَدُّ عَلَى الكُرْسِيِّ.",
+    "example_tr": "Dede sandalyede oturuyor."
+  },
+  {
+    "id": 155,
+    "arabic": "يَفْتَحُ",
+    "turkish": "Açıyor / Açar",
+    "root": "ف-ت-ح",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَفْتَحُ الحَارِسُ بَابَ الحَدِيقَةِ.",
+    "example_tr": "Bekçi bahçenin kapısını açıyor."
+  },
+  {
+    "id": 156,
+    "arabic": "يَغْسِلُ",
+    "turkish": "Yıkıyor / Yıkar",
+    "root": "غ-س-ل",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَغْسِلُ الوَلَدُ يَدَيْهِ قَبْلَ الأَكْلِ.",
+    "example_tr": "Çocuk yemekten önce ellerini yıkar."
+  },
+  {
+    "id": 157,
+    "arabic": "يَلْعَبُ",
+    "turkish": "Oynuyor / Oynar",
+    "root": "ل-ع-ب",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَلْعَبُ الفَرِيقُ بِشَكْلٍ جَيِّدٍ.",
+    "example_tr": "Takım iyi bir şekilde oynuyor."
+  },
+  {
+    "id": 158,
+    "arabic": "يَشْرَبُ",
+    "turkish": "İçiyor / İçer",
+    "root": "ش-ر-ب",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَشْرَبُ المَرِيضُ الدَّوَاءَ.",
+    "example_tr": "Hasta ilacı içiyor."
+  },
+  {
+    "id": 159,
+    "arabic": "يَأْكُلُ",
+    "turkish": "Yiyor / Yer",
+    "root": "أ-ك-ل",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَأْكُلُ الطِّفْلُ طَعَامَهُ بِسُرْعَةٍ.",
+    "example_tr": "Çocuk yemeğini hızla yiyor."
+  },
+  {
+    "id": 160,
+    "arabic": "يَسْمَعُ",
+    "turkish": "Duyuyor / İşitiyor",
+    "root": "س-م-ع",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَسْمَعُ المُسْلِمُ الأَذَانَ.",
+    "example_tr": "Müslüman ezanı işitiyor."
+  },
+  {
+    "id": 161,
+    "arabic": "يَرَى",
+    "turkish": "Görüyor / Görür",
+    "root": "ر-أ-ي",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَرَى السَّائِحُ مَنَاظِرَ جَمِيلَةً.",
+    "example_tr": "Turist güzel manzaralar görüyor."
+  },
+  {
+    "id": 162,
+    "arabic": "يَفْهَمُ",
+    "turkish": "Anlıyor / Anlar",
+    "root": "ف-ه-م",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَفْهَمُ التِّلْمِيذُ المَسْأَلَةَ الصَّعْبَةَ.",
+    "example_tr": "Öğrenci zor problemi anlıyor."
+  },
+  {
+    "id": 163,
+    "arabic": "يَدْرُسُ",
+    "turkish": "Ders çalışıyor",
+    "root": "د-ر-س",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَدْرُسُ الأَخُ لِامْتِحَانِ الجَامِعَةِ.",
+    "example_tr": "Erkek kardeş üniversite sınavına çalışıyor."
+  },
+  {
+    "id": 164,
+    "arabic": "يَرْكَبُ",
+    "turkish": "Biniyor / Biner",
+    "root": "ر-ك-ب",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَرْكَبُ المُسَافِرُ القِطَارَ.",
+    "example_tr": "Yolcu trene biniyor."
+  },
+  {
+    "id": 165,
+    "arabic": "يَدْخُلُ",
+    "turkish": "Giriyor / Girer",
+    "root": "د-خ-ل",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَدْخُلُ المُعَلِّمُ إِلَى الصَّفِّ.",
+    "example_tr": "Öğretmen sınıfa giriyor."
+  },
+  {
+    "id": 166,
+    "arabic": "يَخْرُجُ",
+    "turkish": "Çıkıyor / Çıkar",
+    "root": "خ-ر-ج",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَخْرُجُ المُوَظَّفُ مِنَ الشَّرِكَةِ.",
+    "example_tr": "Çalışan şirketten çıkıyor."
+  },
+  {
+    "id": 167,
+    "arabic": "يُسَافِرُ",
+    "turkish": "Yolculuk yapıyor",
+    "root": "س-ف-ر",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُسَافِرُ التَّاجِرُ إِلَى الخَارِجِ.",
+    "example_tr": "Tüccar yurtdışına yolculuk yapıyor."
+  },
+  {
+    "id": 168,
+    "arabic": "يَرْجِعُ",
+    "turkish": "Dönüyor / Döner",
+    "root": "ر-ج-ع",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَرْجِعُ الأَبُ مِنَ العَمَلِ مَسَاءً.",
+    "example_tr": "Baba akşam işten dönüyor."
+  },
+  {
+    "id": 169,
+    "arabic": "يَعْرِفُ",
+    "turkish": "Biliyor / Tanıyor",
+    "root": "ع-ر-ف",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَعْرِفُ الشَّيْخُ الحَقِيقَةَ.",
+    "example_tr": "Şeyh gerçeği biliyor."
+  },
+  {
+    "id": 170,
+    "arabic": "يَعْمَلُ",
+    "turkish": "Çalışıyor / Yapar",
+    "root": "ع-م-ل",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَعْمَلُ المُهَنْدِسُ فِي المَشْرُوعِ.",
+    "example_tr": "Mühendis projede çalışıyor."
+  },
+  {
+    "id": 171,
+    "arabic": "يَسْأَلُ",
+    "turkish": "Soruyor / Sorar",
+    "root": "س-أ-ل",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَسْأَلُ الصَّحَفِيُّ أَسْئِلَةً كَثِيرَةً.",
+    "example_tr": "Gazeteci çok sorular soruyor."
+  },
+  {
+    "id": 172,
+    "arabic": "يَقُولُ",
+    "turkish": "Diyor / Söylüyor",
+    "root": "ق-و-ل",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَقُولُ المُدِيرُ كَلَامًا مُهِمًّا.",
+    "example_tr": "Müdür önemli bir söz söylüyor."
+  },
+  {
+    "id": 173,
+    "arabic": "يُصَلِّي",
+    "turkish": "Namaz kılıyor",
+    "root": "ص-ل-و",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُصَلِّي المُؤْمِنُ خَمْسَ مَرَّاتٍ.",
+    "example_tr": "Mümin beş vakit namaz kılıyor."
+  },
+  {
+    "id": 174,
+    "arabic": "يَنَامُ",
+    "turkish": "Uyuyor / Uyur",
+    "root": "ن-و-م",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَنَامُ الطِّفْلُ مُبَكِّرًا.",
+    "example_tr": "Çocuk erken uyur."
+  },
+  {
+    "id": 175,
+    "arabic": "يَسْتَيْقِظُ",
+    "turkish": "Uyanıyor / Uyanır",
+    "root": "ي-ق-ظ",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَسْتَيْقِظُ العَامِلُ فِي الصَّبَاحِ البَاكِرِ.",
+    "example_tr": "İşçi sabah erkenden uyanıyor."
+  },
+  {
+    "id": 176,
+    "arabic": "يَبْتَسِمُ",
+    "turkish": "Gülümsüyor",
+    "root": "ب-س-م",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَبْتَسِمُ المُعَلِّمُ لِطُلَّابِهِ.",
+    "example_tr": "Öğretmen öğrencilerine gülümsüyor."
+  },
+  {
+    "id": 177,
+    "arabic": "يَضْحَكُ",
+    "turkish": "Gülüyor / Güler",
+    "root": "ض-ح-ك",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَضْحَكُ الجُمْهُورُ مِنَ المَسْرَحِيَّةِ.",
+    "example_tr": "Seyirci tiyatro oyununa gülüyor."
+  },
+  {
+    "id": 178,
+    "arabic": "يَبْكِي",
+    "turkish": "Ağlıyor / Ağlar",
+    "root": "ب-ك-ي",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَبْكِي اليَتِيمُ بِصَوْتٍ مُنْخَفِضٍ.",
+    "example_tr": "Yetim alçak sesle ağlıyor."
+  },
+  {
+    "id": 179,
+    "arabic": "يَأْخُذُ",
+    "turkish": "Alıyor / Alır",
+    "root": "أ-خ-ذ",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَأْخُذُ النَّاجِحُ شَهَادَتَهُ.",
+    "example_tr": "Başarılı olan sertifikasını alıyor."
+  },
+  {
+    "id": 180,
+    "arabic": "يُعْطِي",
+    "turkish": "Veriyor / Verir",
+    "root": "ع-ط-و",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُعْطِي الغَنِيُّ الصَّدَقَةَ لِلْفَقِيرِ.",
+    "example_tr": "Zengin fakire sadaka veriyor."
+  },
+  {
+    "id": 181,
+    "arabic": "يُحِبُّ",
+    "turkish": "Seviyor / Sever",
+    "root": "ح-ب-ب",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُحِبُّ الإِنْسَانُ وَطَنَهُ.",
+    "example_tr": "İnsan vatanını sever."
+  },
+  {
+    "id": 182,
+    "arabic": "يَكْرَهُ",
+    "turkish": "Nefret ediyor / Sevmiyor",
+    "root": "ك-ر-ه",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَكْرَهُ النَّاسُ الكَذِبَ وَالخِيَانَةَ.",
+    "example_tr": "İnsanlar yalandan ve ihanetten nefret eder."
+  },
+  {
+    "id": 183,
+    "arabic": "يَشْتَرِي",
+    "turkish": "Satın alıyor",
+    "root": "ش-ر-ي",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَشْتَرِي الزَّبُونُ بَضَائِعَ جَدِيدَةً.",
+    "example_tr": "Müşteri yeni mallar satın alıyor."
+  },
+  {
+    "id": 184,
+    "arabic": "يَبِيعُ",
+    "turkish": "Satıyor / Satar",
+    "root": "ب-ي-ع",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَبِيعُ الخَبَّازُ خُبْزًا طَازَجًا.",
+    "example_tr": "Fırıncı taze ekmek satıyor."
+  },
+  {
+    "id": 185,
+    "arabic": "يَبْدَأُ",
+    "turkish": "Başlıyor / Başlar",
+    "root": "ب-د-أ",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَبْدَأُ الدَّرْسُ بَعْدَ قَلِيلٍ.",
+    "example_tr": "Ders birazdan başlıyor."
+  },
+  {
+    "id": 186,
+    "arabic": "يَنْتَهِي",
+    "turkish": "Bitiyor / Bitiriyor",
+    "root": "ن-ه-ي",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَنْتَهِي الاِجْتِمَاعُ فِي المَسَاءِ.",
+    "example_tr": "Toplantı akşam bitiyor."
+  },
+  {
+    "id": 187,
+    "arabic": "يَجْرِي",
+    "turkish": "Koşuyor / Akıyor",
+    "root": "ج-ر-ي",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَجْرِي الرِّيَاضِيُّ فِي السَّاحَةِ.",
+    "example_tr": "Sporcu sahada koşuyor."
+  },
+  {
+    "id": 188,
+    "arabic": "يَمْشِي",
+    "turkish": "Yürüyor / Yürür",
+    "root": "م-ش-ي",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَمْشِي الرَّجُلُ عَلَى الرَّصِيفِ.",
+    "example_tr": "Adam kaldırımda yürüyor."
+  },
+  {
+    "id": 189,
+    "arabic": "يَسْكُنُ",
+    "turkish": "İkamet ediyor / Yaşıyor",
+    "root": "س-ك-ن",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَسْكُنُ العَمُّ فِي قَرْيَةٍ بَعِيدَةٍ.",
+    "example_tr": "Amca uzak bir köyde yaşıyor."
+  },
+  {
+    "id": 190,
+    "arabic": "يُشَاهِدُ",
+    "turkish": "İzliyor / Seyrediyor",
+    "root": "ش-ه-د",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُشَاهِدُ الأَطْفَالُ بَرْنَامَجًا مُفِيدًا.",
+    "example_tr": "Çocuklar faydalı bir program izliyor."
+  },
+  {
+    "id": 191,
+    "arabic": "يُسَاعِدُ",
+    "turkish": "Yardım ediyor",
+    "root": "س-ع-د",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُسَاعِدُ الشَّابُّ الرَّجُلَ العَجُوزَ.",
+    "example_tr": "Genç, yaşlı adama yardım ediyor."
+  },
+  {
+    "id": 192,
+    "arabic": "يَبْحَثُ",
+    "turkish": "Arıyor / Araştırıyor",
+    "root": "ب-ح-ث",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَبْحَثُ العَالِمُ فِي المَكْتَبَةِ.",
+    "example_tr": "Alim kütüphanede araştırıyor."
+  },
+  {
+    "id": 193,
+    "arabic": "يَجِدُ",
+    "turkish": "Buluyor / Bulur",
+    "root": "و-ج-د",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَجِدُ الشُّرْطِيُّ الدَّلِيلَ.",
+    "example_tr": "Polis delili buluyor."
+  },
+  {
+    "id": 194,
+    "arabic": "يُفَكِّرُ",
+    "turkish": "Düşünüyor / Düşünür",
+    "root": "ف-ك-ر",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُفَكِّرُ الفَيْلَسُوفُ فِي الحَيَاةِ.",
+    "example_tr": "Filozof hayat hakkında düşünüyor."
+  },
+  {
+    "id": 195,
+    "arabic": "يَطْبُخُ",
+    "turkish": "Pişiriyor / Pişirir",
+    "root": "ط-ب-خ",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَطْبُخُ الطَّبَّاخُ طَعَامًا لَذِيذًا.",
+    "example_tr": "Aşçı lezzetli bir yemek pişiriyor."
+  },
+  {
+    "id": 196,
+    "arabic": "يَنْتَظِرُ",
+    "turkish": "Bekliyor / Bekler",
+    "root": "ن-ظ-ر",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَنْتَظِرُ الصَّدِيقُ صَدِيقَهُ.",
+    "example_tr": "Arkadaş arkadaşını bekliyor."
+  },
+  {
+    "id": 197,
+    "arabic": "يُعَلِّمُ",
+    "turkish": "Öğretiyor / Öğretir",
+    "root": "ع-ل-م",
+    "type": "Fiil - Muzari",
+    "example_ar": "يُعَلِّمُ الأُسْتَاذُ اللُّغَةَ العَرَبِيَّةَ.",
+    "example_tr": "Hoca Arapça öğretiyor."
+  },
+  {
+    "id": 198,
+    "arabic": "يَتَعَلَّمُ",
+    "turkish": "Öğreniyor / Öğrenir",
+    "root": "ع-ل-م",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَتَعَلَّمُ الأَجْنَبِيُّ ثَقَافَةَ البَلَدِ.",
+    "example_tr": "Yabancı ülkenin kültürünü öğreniyor."
+  },
+  {
+    "id": 199,
+    "arabic": "يَذْكُرُ",
+    "turkish": "Hatırlıyor / Zikrediyor",
+    "root": "ذ-ك-ر",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَذْكُرُ المُسْلِمُ رَبَّهُ دَائِمًا.",
+    "example_tr": "Müslüman Rabbini daima zikreder."
+  },
+  {
+    "id": 200,
+    "arabic": "يَنْسَى",
+    "turkish": "Unutuyor / Unutur",
+    "root": "ن-س-ي",
+    "type": "Fiil - Muzari",
+    "example_ar": "يَنْسَى الإِنْسَانُ بَعْضَ الأَشْيَاءِ مَعَ الوَقْتِ.",
+    "example_tr": "İnsan zamanla bazı şeyleri unutur."
+  },
+  {
+    "id": 201,
+    "arabic": "كَبِير",
+    "turkish": "Büyük",
+    "root": "ك-ب-ر",
+    "type": "Sıfat",
+    "example_ar": "هَذَا مَسْجِدٌ كَبِيرٌ وَجَمِيلٌ.",
+    "example_tr": "Bu büyük ve güzel bir camidir."
+  },
+  {
+    "id": 202,
+    "arabic": "صَغِير",
+    "turkish": "Küçük",
+    "root": "ص-غ-ر",
+    "type": "Sıfat",
+    "example_ar": "اللَّعِبُ مَعَ القِطَّةِ الصَّغِيرَةِ مُفْرِحٌ.",
+    "example_tr": "Küçük kediyle oynamak sevindiricidir."
+  },
+  {
+    "id": 203,
+    "arabic": "جَدِيد",
+    "turkish": "Yeni",
+    "root": "ج-د-د",
+    "type": "Sıfat",
+    "example_ar": "اِشْتَرَيْتُ ثَوْبًا جَدِيدًا لِلْعِيدِ.",
+    "example_tr": "Bayram için yeni bir elbise satın aldım."
+  },
+  {
+    "id": 204,
+    "arabic": "قَدِيم",
+    "turkish": "Eski",
+    "root": "ق-د-م",
+    "type": "Sıfat",
+    "example_ar": "هَذِهِ المَدِينَةُ لَهَا تَارِيخٌ قَدِيمٌ.",
+    "example_tr": "Bu şehrin eski bir tarihi var."
+  },
+  {
+    "id": 205,
+    "arabic": "طَوِيل",
+    "turkish": "Uzun",
+    "root": "ط-و-ل",
+    "type": "Sıfat",
+    "example_ar": "نَهْرُ النِّيلِ نَهْرٌ طَوِيلٌ جِدًّا.",
+    "example_tr": "Nil nehri çok uzun bir nehirdir."
+  },
+  {
+    "id": 206,
+    "arabic": "قَصِير",
+    "turkish": "Kısa",
+    "root": "ق-ص-ر",
+    "type": "Sıfat",
+    "example_ar": "هَذَا الطَّرِيقُ قَصِيرٌ وَآمِنٌ.",
+    "example_tr": "Bu yol kısa ve güvenlidir."
+  },
+  {
+    "id": 207,
+    "arabic": "جَمِيل",
+    "turkish": "Güzel",
+    "root": "ج-م-ل",
+    "type": "Sıfat",
+    "example_ar": "رَأَيْتُ مَنْظَرًا جَمِيلًا فِي الغَابَةِ.",
+    "example_tr": "Ormanda güzel bir manzara gördüm."
+  },
+  {
+    "id": 208,
+    "arabic": "قَبِيح",
+    "turkish": "Çirkin",
+    "root": "ق-ب-ح",
+    "type": "Sıfat",
+    "example_ar": "الكَذِبُ عَمَلٌ قَبِيحٌ.",
+    "example_tr": "Yalan söylemek çirkin bir iştir."
+  },
+  {
+    "id": 209,
+    "arabic": "غَنِيّ",
+    "turkish": "Zengin",
+    "root": "غ-ن-ي",
+    "type": "Sıfat",
+    "example_ar": "سَاعَدَ الرَّجُلُ الغَنِيُّ الفُقَرَاءَ.",
+    "example_tr": "Zengin adam fakirlere yardım etti."
+  },
+  {
+    "id": 210,
+    "arabic": "فَقِير",
+    "turkish": "Fakir",
+    "root": "ف-ق-ر",
+    "type": "Sıfat",
+    "example_ar": "أَعْطَى الصَّدَقَةَ لِرَجُلٍ فَقِيرٍ.",
+    "example_tr": "Fakir bir adama sadaka verdi."
+  },
+  {
+    "id": 211,
+    "arabic": "صَعْب",
+    "turkish": "Zor",
+    "root": "ص-ع-ب",
+    "type": "Sıfat",
+    "example_ar": "هَذَا الاِمْتِحَانُ صَعْبٌ لِلْغَايَةِ.",
+    "example_tr": "Bu sınav son derece zordur."
+  },
+  {
+    "id": 212,
+    "arabic": "سَهْل",
+    "turkish": "Kolay",
+    "root": "س-ه-ل",
+    "type": "Sıfat",
+    "example_ar": "فَهِمْتُ الدَّرْسَ لِأَنَّهُ سَهْلٌ.",
+    "example_tr": "Dersi anladım çünkü kolaydır."
+  },
+  {
+    "id": 213,
+    "arabic": "غَالٍ",
+    "turkish": "Pahalı",
+    "root": "غ-ل-و",
+    "type": "Sıfat",
+    "example_ar": "الذَّهَبُ مَعْدِنٌ غَالٍ.",
+    "example_tr": "Altın pahalı bir madendir."
+  },
+  {
+    "id": 214,
+    "arabic": "رَخِيص",
+    "turkish": "Ucuz",
+    "root": "ر-خ-ص",
+    "type": "Sıfat",
+    "example_ar": "اِشْتَرَيْتُ حِذَاءً رَخِيصًا.",
+    "example_tr": "Ucuz bir ayakkabı satın aldım."
+  },
+  {
+    "id": 215,
+    "arabic": "سَرِيع",
+    "turkish": "Hızlı",
+    "root": "س-ر-ع",
+    "type": "Sıfat",
+    "example_ar": "القِطَارُ السَّرِيعُ مُرِيحٌ.",
+    "example_tr": "Hızlı tren rahattır."
+  },
+  {
+    "id": 216,
+    "arabic": "بَطِيء",
+    "turkish": "Yavaş",
+    "root": "ب-ط-أ",
+    "type": "Sıfat",
+    "example_ar": "السُّلَحْفَاةُ حَيَوَانٌ بَطِيءٌ.",
+    "example_tr": "Kaplumbağa yavaş bir hayvandır."
+  },
+  {
+    "id": 217,
+    "arabic": "قَوِيّ",
+    "turkish": "Güçlü",
+    "root": "ق-و-ي",
+    "type": "Sıfat",
+    "example_ar": "المُؤْمِنُ القَوِيُّ خَيْرٌ مِنَ الضَّعِيفِ.",
+    "example_tr": "Güçlü mümin, zayıf olandan hayırlıdır."
+  },
+  {
+    "id": 218,
+    "arabic": "ضَعِيف",
+    "turkish": "Zayıf / Güçsüz",
+    "root": "ض-ع-ف",
+    "type": "Sıfat",
+    "example_ar": "المَرِيضُ جِسْمُهُ ضَعِيفٌ.",
+    "example_tr": "Hastanın bedeni zayıftır."
+  },
+  {
+    "id": 219,
+    "arabic": "ثَقِيل",
+    "turkish": "Ağır",
+    "root": "ث-ق-ل",
+    "type": "Sıfat",
+    "example_ar": "هَذَا الصُّنْدُوقُ ثَقِيلٌ جِدًّا.",
+    "example_tr": "Bu kutu çok ağırdır."
+  },
+  {
+    "id": 220,
+    "arabic": "خَفِيف",
+    "turkish": "Hafif",
+    "root": "خ-ف-ف",
+    "type": "Sıfat",
+    "example_ar": "الرِّيشَةُ شَيْءٌ خَفِيفٌ.",
+    "example_tr": "Tüy hafif bir şeydir."
+  },
+  {
+    "id": 221,
+    "arabic": "وَاسِع",
+    "turkish": "Geniş",
+    "root": "و-س-ع",
+    "type": "Sıfat",
+    "example_ar": "لَنَا بَيْتٌ وَاسِعٌ فِي القَرْيَةِ.",
+    "example_tr": "Köyde geniş bir evimiz var."
+  },
+  {
+    "id": 222,
+    "arabic": "ضَيِّق",
+    "turkish": "Dar",
+    "root": "ض-ي-ق",
+    "type": "Sıfat",
+    "example_ar": "هَذَا الشَّارِعُ ضَيِّقٌ لِلسَّيَّارَاتِ.",
+    "example_tr": "Bu sokak arabalar için dardır."
+  },
+  {
+    "id": 223,
+    "arabic": "نَظِيف",
+    "turkish": "Temiz",
+    "root": "ن-ظ-ف",
+    "type": "Sıfat",
+    "example_ar": "الإِسْلَامُ يُحِبُّ الثَّوْبَ النَّظِيفَ.",
+    "example_tr": "İslam temiz elbiseyi sever."
+  },
+  {
+    "id": 224,
+    "arabic": "قَذِر",
+    "turkish": "Kirli / Pis",
+    "root": "ق-ذ-ر",
+    "type": "Sıfat",
+    "example_ar": "تَغْسِلُ الأُمُّ المَلَابِسَ القَذِرَةَ.",
+    "example_tr": "Anne kirli kıyafetleri yıkıyor."
+  },
+  {
+    "id": 225,
+    "arabic": "بَارِد",
+    "turkish": "Soğuk",
+    "root": "ب-ر-د",
+    "type": "Sıfat",
+    "example_ar": "الجَوُّ بَارِدٌ فِي فَصْلِ الشِّتَاءِ.",
+    "example_tr": "Kış mevsiminde hava soğuktur."
+  },
+  {
+    "id": 226,
+    "arabic": "حَارّ",
+    "turkish": "Sıcak",
+    "root": "ح-ر-ر",
+    "type": "Sıfat",
+    "example_ar": "شَرِبْتُ شَايًا حَارًّا الصَّبَاحَ.",
+    "example_tr": "Sabah sıcak bir çay içtim."
+  },
+  {
+    "id": 227,
+    "arabic": "قَرِيب",
+    "turkish": "Yakın",
+    "root": "ق-ر-ب",
+    "type": "Sıfat",
+    "example_ar": "مَدْرَسَتِي قَرِيبَةٌ مِنَ البَيْتِ.",
+    "example_tr": "Okulum eve yakındır."
+  },
+  {
+    "id": 228,
+    "arabic": "بَعِيد",
+    "turkish": "Uzak",
+    "root": "ب-ع-د",
+    "type": "Sıfat",
+    "example_ar": "المَطَارُ بَعِيدٌ عَنِ المَدِينَةِ.",
+    "example_tr": "Havalimanı şehre uzaktır."
+  },
+  {
+    "id": 229,
+    "arabic": "عَالِم",
+    "turkish": "Alim / Bilgili",
+    "root": "ع-ل-م",
+    "type": "Sıfat",
+    "example_ar": "الرَّجُلُ العَالِمُ يُفِيدُ المُجْتَمَعَ.",
+    "example_tr": "Bilgili adam topluma fayda sağlar."
+  },
+  {
+    "id": 230,
+    "arabic": "جَاهِل",
+    "turkish": "Cahil / Bilgisiz",
+    "root": "ج-ه-ل",
+    "type": "Sıfat",
+    "example_ar": "الجَاهِلُ عَدُوُّ نَفْسِهِ.",
+    "example_tr": "Cahil kendisinin düşmanıdır."
+  },
+  {
+    "id": 231,
+    "arabic": "شُجَاع",
+    "turkish": "Cesur",
+    "root": "ش-ج-ع",
+    "type": "Sıfat",
+    "example_ar": "الجُنْدِيُّ الشُّجَاعُ لَا يَخَافُ.",
+    "example_tr": "Cesur asker korkmaz."
+  },
+  {
+    "id": 232,
+    "arabic": "جَبَان",
+    "turkish": "Korkak",
+    "root": "ج-ب-ن",
+    "type": "Sıfat",
+    "example_ar": "الرَّجُلُ الجَبَانُ يَهْرُبُ دَائِمًا.",
+    "example_tr": "Korkak adam daima kaçar."
+  },
+  {
+    "id": 233,
+    "arabic": "كَرِيم",
+    "turkish": "Cömert",
+    "root": "ك-ر-م",
+    "type": "Sıfat",
+    "example_ar": "المُسْلِمُ كَرِيمٌ مَعَ ضُيُوفِهِ.",
+    "example_tr": "Müslüman misafirlerine karşı cömerttir."
+  },
+  {
+    "id": 234,
+    "arabic": "بَخِيل",
+    "turkish": "Cimri",
+    "root": "ب-خ-ل",
+    "type": "Sıfat",
+    "example_ar": "البَخِيلُ لَا يُعْطِي مَالَهُ لِأَحَدٍ.",
+    "example_tr": "Cimri parasını kimseye vermez."
+  },
+  {
+    "id": 235,
+    "arabic": "صَادِق",
+    "turkish": "Dürüst / Doğru sözlü",
+    "root": "ص-د-ق",
+    "type": "Sıfat",
+    "example_ar": "التَّاجِرُ الصَّادِقُ أَمِينٌ.",
+    "example_tr": "Dürüst tüccar güvenilirdir."
+  },
+  {
+    "id": 236,
+    "arabic": "كَاذِب",
+    "turkish": "Yalancı",
+    "root": "ك-ذ-ب",
+    "type": "Sıfat",
+    "example_ar": "لَا تُصَادِقْ رَجُلًا كَاذِبًا.",
+    "example_tr": "Yalancı bir adamla arkadaşlık etme."
+  },
+  {
+    "id": 237,
+    "arabic": "عَادِل",
+    "turkish": "Adil",
+    "root": "ع-د-ل",
+    "type": "Sıfat",
+    "example_ar": "القَاضِي العَادِلُ يَحْكُمُ بِالحَقِّ.",
+    "example_tr": "Adil hakim hak ile hükmeder."
+  },
+  {
+    "id": 238,
+    "arabic": "ظَالِم",
+    "turkish": "Zalim",
+    "root": "ظ-ل-م",
+    "type": "Sıfat",
+    "example_ar": "نِهَايَةُ الحَاكِمِ الظَّالِمِ سَيِّئَةٌ.",
+    "example_tr": "Zalim yöneticinin sonu kötüdür."
+  },
+  {
+    "id": 239,
+    "arabic": "مُفِيد",
+    "turkish": "Faydalı",
+    "root": "ف-ي-د",
+    "type": "Sıfat",
+    "example_ar": "قِرَاءَةُ الكُتُبِ عَمَلٌ مُفِيدٌ.",
+    "example_tr": "Kitap okumak faydalı bir iştir."
+  },
+  {
+    "id": 240,
+    "arabic": "ضَارّ",
+    "turkish": "Zararlı",
+    "root": "ض-ر-ر",
+    "type": "Sıfat",
+    "example_ar": "التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ.",
+    "example_tr": "Sigara içmek sağlığa zararlıdır."
+  },
+  {
+    "id": 241,
+    "arabic": "سَعِيد",
+    "turkish": "Mutlu",
+    "root": "س-ع-د",
+    "type": "Sıfat",
+    "example_ar": "النَّاجِحُ سَعِيدٌ بِنَتِيجَتِهِ.",
+    "example_tr": "Başarılı kişi sonucundan mutludur."
+  },
+  {
+    "id": 242,
+    "arabic": "حَزِين",
+    "turkish": "Üzgün",
+    "root": "ح-ز-ن",
+    "type": "Sıfat",
+    "example_ar": "الطِّفْلُ حَزِينٌ لِفِقْدَانِ لُعْبَتِهِ.",
+    "example_tr": "Çocuk oyuncağını kaybettiği için üzgün."
+  },
+  {
+    "id": 243,
+    "arabic": "ذَكِيّ",
+    "turkish": "Zeki",
+    "root": "ذ-ك-ي",
+    "type": "Sıfat",
+    "example_ar": "الطَّالِبُ الذَّكِيُّ يَفْهَمُ بِسُرْعَةٍ.",
+    "example_tr": "Zeki öğrenci hızla anlar."
+  },
+  {
+    "id": 244,
+    "arabic": "غَبِيّ",
+    "turkish": "Aptal / Anlayışsız",
+    "root": "غ-ب-ي",
+    "type": "Sıfat",
+    "example_ar": "التَّصَرُّفُ بِغَضَبٍ عَمَلٌ غَبِيٌّ.",
+    "example_tr": "Öfkeyle hareket etmek aptalca bir iştir."
+  },
+  {
+    "id": 245,
+    "arabic": "نَاجِح",
+    "turkish": "Başarılı",
+    "root": "ن-ج-ح",
+    "type": "Sıfat",
+    "example_ar": "أَخِي طَبِيبٌ نَاجِحٌ فِي عَمَلِهِ.",
+    "example_tr": "Kardeşim işinde başarılı bir doktordur."
+  },
+  {
+    "id": 246,
+    "arabic": "فَاشِل",
+    "turkish": "Başarısız",
+    "root": "ف-ش-ل",
+    "type": "Sıfat",
+    "example_ar": "المُتَكَاسِلُ شَخْصٌ فَاشِلٌ.",
+    "example_tr": "Tembellik eden kişi başarısızdır."
+  },
+  {
+    "id": 247,
+    "arabic": "صَحِيح",
+    "turkish": "Doğru",
+    "root": "ص-ح-ح",
+    "type": "Sıfat",
+    "example_ar": "هَذَا الجَوَابُ صَحِيحٌ تَمَامًا.",
+    "example_tr": "Bu cevap tamamen doğrudur."
+  },
+  {
+    "id": 248,
+    "arabic": "خَاطِئ",
+    "turkish": "Hatalı / Yanlış",
+    "root": "خ-ط-أ",
+    "type": "Sıfat",
+    "example_ar": "الاِعْتِقَادُ بِالخُرَافَاتِ شَيْءٌ خَاطِئٌ.",
+    "example_tr": "Hurafelere inanmak yanlış bir şeydir."
+  },
+  {
+    "id": 249,
+    "arabic": "سَمِين",
+    "turkish": "Şişman",
+    "root": "س-م-ن",
+    "type": "Sıfat",
+    "example_ar": "هَذَا الرَّجُلُ سَمِينٌ لِكَثْرَةِ الأَكْلِ.",
+    "example_tr": "Bu adam çok yemekten dolayı şişmandır."
+  },
+  {
+    "id": 250,
+    "arabic": "نَحِيف",
+    "turkish": "Zayıf / İnce",
+    "root": "ن-ح-ف",
+    "type": "Sıfat",
+    "example_ar": "الشَّابُّ نَحِيفٌ لِأَنَّهُ يَلْعَبُ الرِّيَاضَةَ.",
+    "example_tr": "Genç spor yaptığı için incedir."
+  }
+]
